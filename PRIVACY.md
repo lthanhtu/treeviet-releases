@@ -1,6 +1,6 @@
 # Chính sách quyền riêng tư — TreeViet
 
-*Cập nhật: 17/10/2026*
+*Cập nhật: 23/12/2026*
 
 **TreeViet không thu thập, không lưu trữ và không gửi dữ liệu của bạn cho Nhà phát hành.** Ứng dụng không có telemetry, không thống kê sử dụng (analytics), không gửi báo cáo lỗi tự động, không quảng cáo và không theo dõi. TreeViet không có máy chủ riêng để nhận dữ liệu của bạn.
 
@@ -26,6 +26,9 @@ Mọi dữ liệu do ứng dụng tạo ra chỉ được lưu trên máy của 
 | Bạn bấm mở một liên kết | Trình duyệt của bạn | — |
 
 Các dịch vụ trên (GitHub, GitLab, Gravatar…) có chính sách quyền riêng tư riêng của họ.
+
+## Form đánh giá (tự nguyện, ngoài ứng dụng)
+Nhà phát hành có một Google Form để bạn đánh giá TreeViet và nhận key Pro 6 tháng. Chỉ khi **bạn tự mở và điền** form: Google Forms lưu email (đã xác minh qua tài khoản Google của bạn) và câu trả lời vào một Google Sheet riêng tư của tài khoản TreeViet; email chỉ dùng để gửi key qua mail và câu trả lời chỉ dùng để cải thiện sản phẩm, không chia sẻ cho bên thứ ba. Việc lưu trữ do Google thực hiện theo chính sách của Google. Ứng dụng không gửi gì tới form; key nhận được vẫn được kiểm tra ngay trên máy.
 
 ## Liên hệ
 gittreeviet@gmail.com
