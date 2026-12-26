@@ -9,14 +9,14 @@
 
 | Hệ điều hành / OS | File cài / Installer |
 |---|---|
-| **macOS** (Apple Silicon + Intel, 11+) | [TreeViet-macOS-universal-v0.3.23.dmg](../../releases/download/v0.3.23/TreeViet-macOS-universal-v0.3.23.dmg) |
-| **Windows 10/11** x64 | [TreeViet-Windows-x64-setup-v0.3.23.exe](../../releases/download/v0.3.23/TreeViet-Windows-x64-setup-v0.3.23.exe) |
-| **Linux** x64 — Ubuntu/Debian | [TreeViet-Linux-x64-v0.3.23.deb](../../releases/download/v0.3.23/TreeViet-Linux-x64-v0.3.23.deb) |
+| **macOS** (Apple Silicon + Intel, 11+) | [TreeViet-macOS-universal-v0.3.24.dmg](../../releases/download/v0.3.24/TreeViet-macOS-universal-v0.3.24.dmg) |
+| **Windows 10/11** x64 | [TreeViet-Windows-x64-setup-v0.3.24.exe](../../releases/download/v0.3.24/TreeViet-Windows-x64-setup-v0.3.24.exe) |
+| **Linux** x64 — Ubuntu/Debian | [TreeViet-Linux-x64-v0.3.24.deb](../../releases/download/v0.3.24/TreeViet-Linux-x64-v0.3.24.deb) |
 
 ### Cài đặt / Install
 - **macOS**: mở `.dmg`, kéo TreeViet vào *Applications* rồi mở app. Lần đầu macOS báo "Apple không thể xác minh TreeViet…" (do app chưa đăng ký với Apple, không phải mã độc): bấm **Done**, vào **System Settings → Privacy & Security**, kéo xuống bấm **Open Anyway** → **Open** (chỉ cần một lần; macOS 14 trở về trước: chuột phải vào app → **Open**). Hoặc chạy `xattr -dr com.apple.quarantine /Applications/TreeViet.app`.
 - **Windows**: chạy `setup.exe`. Nếu SmartScreen hiện "Windows protected your PC": **More info** → **Run anyway**. Cần WebView2 (có sẵn trên Windows 10/11 mới).
-- **Linux** (Ubuntu/Debian): `sudo apt install ./TreeViet-Linux-x64-v0.3.23.deb`. Nếu cửa sổ trắng trên máy NVIDIA: `WEBKIT_DISABLE_DMABUF_RENDERER=1`.
+- **Linux** (Ubuntu/Debian): `sudo apt install ./TreeViet-Linux-x64-v0.3.24.deb`. Nếu cửa sổ trắng trên máy NVIDIA: `WEBKIT_DISABLE_DMABUF_RENDERER=1`.
 - Cần cài **Git** trên máy / requires **Git** installed.
 
 ### 🧩 Extension cho VS Code / VS Code extension
